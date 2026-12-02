@@ -1,18 +1,47 @@
+import { useRef } from "react";
 import styles from "./Home.module.css";
 
 import github from "../../assets/github.svg";
 import linkedin from "../../assets/linkedin.svg";
 import youtube from "../../assets/youtube.svg";
 import Divider from "@/components/divider/Divider";
+import Lanyard from "@/components/lanyard/Lanyard";
 import gintu from "../../images/gintu.jpeg";
+import lanyardBack from "../../assets/lanyard-back.svg";
+import lanyardStrap from "../../assets/lanyard-strap.svg";
 
 export default function Home() {
+  const slotRef = useRef<HTMLDivElement>(null);
+
   return (
     <section className={"section"}>
+      <div className={styles.lanyardOverlay}>
+        <Lanyard
+          anchorRef={slotRef}
+          passThrough={true}
+          frontImage={gintu}
+          backImage={lanyardBack}
+          strapImage={lanyardStrap}
+          cardColor="#141414"
+          strapColor="#141414"
+          orientation="portrait"
+          finish="glossy"
+          cornerRadius={0.28}
+          size={0.62}
+          strapLength={0.32}
+          strapWidth={0.68}
+          metal="silver"
+          breeze={0.45}
+          interactive={true}
+          intro={true}
+        />
+      </div>
       <div className="grid-container">
         <div className="col-span-4">
-          <div className={styles.imageContainer}>
-            <img src={gintu} alt="Gintu" />
+          <div ref={slotRef} className={styles.lanyardSlot}>
+            <span className={styles.lanyardHint} aria-hidden="true">
+              Drag · Throw · Click to flip
+            </span>
           </div>
         </div>
         <div className="col-span-8">

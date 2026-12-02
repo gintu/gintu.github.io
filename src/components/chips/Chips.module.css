@@ -1,14 +1,17 @@
 .chips {
-    background-color: var(--second-color);
+    background-color: rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--border-subtle);
     display: inline-block;
     border-radius: 50px;
-    padding: 5px 10px;
+    padding: 6px 14px;
     margin: 0 8px 8px 0;
 }
 
 .chips p {
-    line-height: 2px;
-    margin: 3px;
-    padding: 3px;
-    font-size: 1rem;
+    color: var(--text-primary);
+    line-height: 1.2;
+    margin: 0;
+    padding: 0;
+    font-size: 1.2rem;
+    font-weight: 600;
 }

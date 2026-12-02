@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1440" viewBox="0 0 1024 1440" fill="none">
+  <rect width="1024" height="1440" fill="#121212" />
+
+  <!-- Subtle architectural grid lines -->
+  <line x1="88" y1="0" x2="88" y2="1440" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" />
+  <line x1="936" y1="0" x2="936" y2="1440" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" />
+  <line x1="0" y1="220" x2="1024" y2="220" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" />
+  <line x1="0" y1="1150" x2="1024" y2="1150" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" />
+
+  <!-- Top pass header -->
+  <text x="120" y="300" fill="#f1f1ee" fill-opacity="0.45" font-family="Manrope, -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="700" letter-spacing="6">
+    ALL ACCESS // 01
+  </text>
+  <circle cx="888" cy="292" r="10" fill="#f1f1ee" fill-opacity="0.85" />
+
+  <!-- Monogram mark -->
+  <g transform="translate(120, 400)">
+    <rect x="0" y="0" width="144" height="144" rx="28" stroke="#f1f1ee" stroke-opacity="0.22" stroke-width="3" />
+    <text x="72" y="92" text-anchor="middle" fill="#f1f1ee" font-family="Manrope, -apple-system, BlinkMacSystemFont, sans-serif" font-size="64" font-weight="800" letter-spacing="-2">
+      GT
+    </text>
+  </g>
+
+  <!-- Name & title -->
+  <text x="120" y="670" fill="#f1f1ee" font-family="Manrope, -apple-system, BlinkMacSystemFont, sans-serif" font-size="76" font-weight="800" letter-spacing="-2">
+    GINTU TOM
+  </text>
+  <text x="120" y="732" fill="#f1f1ee" fill-opacity="0.58" font-family="Manrope, -apple-system, BlinkMacSystemFont, sans-serif" font-size="32" font-weight="600" letter-spacing="1">
+    Developer · Designer
+  </text>
+
+  <!-- Philosophy / metadata block -->
+  <line x1="120" y1="810" x2="904" y2="810" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2" />
+
+  <text x="120" y="882" fill="#f1f1ee" fill-opacity="0.42" font-family="Manrope, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" letter-spacing="4">
+    FOCUS
+  </text>
+  <text x="120" y="928" fill="#f1f1ee" fill-opacity="0.88" font-family="Manrope, -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="600">
+    Craft, Systems &amp; Storytelling
+  </text>
+
+  <text x="120" y="1018" fill="#f1f1ee" fill-opacity="0.42" font-family="Manrope, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" letter-spacing="4">
+    WEB
+  </text>
+  <text x="120" y="1064" fill="#f1f1ee" fill-opacity="0.88" font-family="Manrope, -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="600">
+    gintu.github.io
+  </text>
+
+  <!-- Minimal barcode footer -->
+  <g transform="translate(120, 1210)" fill="#f1f1ee" fill-opacity="0.72">
+    <rect x="0" y="0" width="8" height="96" />
+    <rect x="18" y="0" width="4" height="96" />
+    <rect x="30" y="0" width="14" height="96" />
+    <rect x="54" y="0" width="6" height="96" />
+    <rect x="70" y="0" width="4" height="96" />
+    <rect x="86" y="0" width="12" height="96" />
+    <rect x="110" y="0" width="4" height="96" />
+    <rect x="124" y="0" width="10" height="96" />
+    <rect x="146" y="0" width="4" height="96" />
+    <rect x="160" y="0" width="16" height="96" />
+    <rect x="186" y="0" width="6" height="96" />
+    <rect x="202" y="0" width="8" height="96" />
+    <rect x="220" y="0" width="4" height="96" />
+    <rect x="234" y="0" width="12" height="96" />
+    <rect x="256" y="0" width="6" height="96" />
+    <rect x="272" y="0" width="14" height="96" />
+    <rect x="296" y="0" width="4" height="96" />
+    <rect x="310" y="0" width="8" height="96" />
+  </g>
+  <text x="904" y="1272" text-anchor="end" fill="#f1f1ee" fill-opacity="0.45" font-family="Manrope, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" letter-spacing="4">
+    CLICK TO FLIP
+  </text>
+</svg>

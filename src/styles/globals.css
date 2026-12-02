@@ -17,10 +17,29 @@
 
 /* CSS Variables */
 :root {
-  --main-color: #8f8f8f;
-  --second-color: #030303;
-  --third-color: #EA728C;
-  --background-color: #ededeb;
+  /* Light paper palette matching taamannae.dev */
+  --bg-color: #f1f1ee;
+  --header-big: rgba(0, 0, 0, 0.3);
+  --header-small: #030303;
+
+  --text-primary: #030303;
+  --text-muted: rgba(0, 0, 0, 0.55);
+  --border-subtle: rgba(0, 0, 0, 0.12);
+  --border-focus: rgba(0, 0, 0, 0.35);
+  --text-halo:
+    0 0 3px #f1f1ee,
+    0 0 6px #f1f1ee,
+    0 0 10px #f1f1ee,
+    0 0 14px #f1f1ee,
+    0 0 20px rgba(241, 241, 238, 0.98),
+    0 0 28px rgba(241, 241, 238, 0.95),
+    0 0 38px rgba(241, 241, 238, 0.85);
+
+  /* Legacy mappings */
+  --main-color: var(--text-muted);
+  --second-color: var(--text-primary);
+  --third-color: rgba(0, 0, 0, 0.04);
+  --background-color: var(--bg-color);
 
   /* Breakpoints */
   --phone-xs: 20em;
@@ -182,30 +201,53 @@ html {
 
 body {
   box-sizing: border-box;
-  background: var(--background-color);
-  color: var(--main-color) !important;
+  background-color: var(--background-color);
+  color: var(--text-muted);
   margin: 0;
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Fixed paper texture overlay matching taamannae.dev */
+.texture {
+  background-position: center;
+  background-size: cover;
+  height: 100%;
+  left: 0;
+  mix-blend-mode: overlay;
+  opacity: 0.7;
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999999999;
 }
 
 /* Typography */
 h1 {
+  color: var(--header-big);
   font-size: clamp(4.2rem, 12vw + 1rem, 8.6rem);
   font-weight: 800;
   line-height: 120%;
+  letter-spacing: -0.02em;
 }
 
 h2 {
+  color: var(--header-small);
   font-size: 3.8rem;
-  font-weight: 600;
+  font-weight: 700;
+  letter-spacing: -0.01em;
 }
 
 h3 {
+  color: var(--text-muted);
   font-size: 2.5rem;
   font-weight: 600;
   line-height: 180%;
 }
 
 h4 {
+  color: var(--text-primary);
   font-weight: 600;
   font-size: 16px;
 }
@@ -214,12 +256,14 @@ p {
   font-weight: 600;
   line-height: 170%;
   font-size: 1.7rem;
+  color: var(--text-muted);
 }
 
 a {
   font-size: 1.6rem;
   font-weight: 600;
   text-decoration: none;
+  color: var(--text-primary);
 }
 
 a:hover {
@@ -278,7 +322,7 @@ a:hover {
 }
 
 .text-black {
-  color: var(--second-color);
+  color: var(--text-primary);
   font-weight: 800;
 }
 

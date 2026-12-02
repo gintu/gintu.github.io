@@ -1,23 +1,53 @@
+.footer {
+    position: relative;
+    width: 100%;
+    padding: 10rem 0 6rem;
+    overflow: hidden;
+}
+
+.background {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
 .linkStyles {
     text-decoration: none;
     display: flex;
     cursor: pointer;
     line-height: 3rem;
-    color: var(--main-color);
+    color: var(--text-muted);
+    text-shadow: var(--text-halo);
+    transition: color 0.2s ease, transform 0.2s ease;
 }
 
-.linkStyles:hover {}
+.linkStyles:hover {
+    color: var(--text-primary);
+    transform: translateX(2px);
+}
 
 .bottomText {
-
     font-size: 1.3rem;
     text-align: center;
     margin-top: 4rem;
+    color: var(--text-muted);
+    opacity: 0.8;
+    text-shadow: var(--text-halo);
 }
 
 .title {
     font-size: 3rem;
     margin: 0;
+    color: var(--text-primary);
+    text-shadow: var(--text-halo);
 }
 
 .gridCol3 {

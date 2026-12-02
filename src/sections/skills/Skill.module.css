@@ -10,8 +10,8 @@
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     margin: auto;
-    border-top: 0.5px solid #0000001f;
-    border-left: 0.5px solid #0000001f;
+    border-top: 1px solid var(--border-subtle);
+    border-left: 1px solid var(--border-subtle);
 }
 
 @media only screen and (min-width: 56.25em) and (max-width: 68.75em) {
@@ -36,7 +36,12 @@
 }
 
 .box {
-    border-right: 0.5px solid #0000001f;
-    border-bottom: 0.5px solid #0000001f;
+    border-right: 1px solid var(--border-subtle);
+    border-bottom: 1px solid var(--border-subtle);
     padding: 2rem;
+    transition: background-color 0.2s ease;
+}
+
+.box:hover {
+    background-color: rgba(0, 0, 0, 0.04);
 }

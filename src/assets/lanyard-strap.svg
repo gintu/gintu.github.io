@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="192" viewBox="0 0 512 192" fill="none">
+  <rect width="512" height="192" fill="#141414" />
+  <!-- Subtle woven edge stitching -->
+  <line x1="0" y1="16" x2="512" y2="16" stroke="#f1f1ee" stroke-opacity="0.16" stroke-width="2" stroke-dasharray="10 8" />
+  <line x1="0" y1="176" x2="512" y2="176" stroke="#f1f1ee" stroke-opacity="0.16" stroke-width="2" stroke-dasharray="10 8" />
+  <!-- Minimal repeating typography along the lanyard strap -->
+  <text x="36" y="106" fill="#f1f1ee" fill-opacity="0.78" font-family="Manrope, -apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="800" letter-spacing="6">
+    GINTU TOM
+  </text>
+  <circle cx="304" cy="96" r="5" fill="#f1f1ee" fill-opacity="0.4" />
+  <text x="336" y="106" fill="#f1f1ee" fill-opacity="0.45" font-family="Manrope, -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="700" letter-spacing="4">
+    DEV / DESIGN
+  </text>
+</svg>

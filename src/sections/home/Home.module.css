@@ -1,29 +1,42 @@
 
-.imageContainer {
+.lanyardOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
     width: 100%;
-    height: 100%;
-    border-radius: 10px;
-    overflow: hidden;
+    height: 115rem;
+    z-index: 50;
+    pointer-events: none;
 }
 
-.imageContainer img {
+.lanyardSlot {
+    position: relative;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    min-height: 56rem;
+}
+
+.lanyardHint {
+    position: absolute;
+    bottom: 1rem;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    opacity: 0.55;
+    pointer-events: none;
 }
 
 @media only screen and (max-width: 56.25em) {
-    .imageContainer {
-        width: 30rem;
-        height: 100%;
-        object-fit: cover;
+    .lanyardSlot {
+        width: 100%;
+        height: 48rem;
+        min-height: 48rem;
     }
-
-    .imageContainer img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
 }
 
 .col2grid {
@@ -47,4 +60,33 @@
     display: flex;
     gap: 2rem;
     margin-top: 3rem;
+}
+
+.iconContainer a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 4.4rem;
+    height: 4.4rem;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.04);
+    border: 1px solid var(--border-subtle);
+    transition: all 0.25s ease;
+}
+
+.iconContainer a img {
+    width: 2.2rem;
+    height: 2.2rem;
+    opacity: 0.85;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.iconContainer a:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+    border-color: rgba(0, 0, 0, 0.25);
+    transform: translateY(-2px);
+}
+
+.iconContainer a:hover img {
+    opacity: 1;
 }

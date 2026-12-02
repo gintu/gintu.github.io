@@ -1,6 +1,6 @@
 .divider {
     width: 100%;
-    height: 0.5px;
-    background-color: #0000001f;
+    height: 1px;
+    background-color: var(--border-subtle);
     margin-top: 4rem;
 }

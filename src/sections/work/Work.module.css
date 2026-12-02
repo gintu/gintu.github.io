@@ -14,7 +14,7 @@
 
 .time::after {
     content: '';
-    background: var(--main-color);
+    background: var(--text-primary);
     width: 20px;
     height: 20px;
     position: absolute;
@@ -35,7 +35,8 @@
 }
 
 .card {
-    background: #ea728c;
+    background: rgba(0, 0, 0, 0.035);
+    border: 1px solid var(--border-subtle);
     border-radius: 10px;
     height: 100%;
     width: 100%;
@@ -52,7 +53,7 @@
     top: 0;
     width: 5px;
     border-radius: 20px;
-    background: var(--main-color);
+    background: var(--text-primary);
     transition: height 0.2s ease-in;
 }
 
